@@ -1,0 +1,14 @@
+/home/vitor/TesteCsharp/PalindromoSolution/bin/Debug/net8.0/PalindromoSolution
+/home/vitor/TesteCsharp/PalindromoSolution/bin/Debug/net8.0/PalindromoSolution.deps.json
+/home/vitor/TesteCsharp/PalindromoSolution/bin/Debug/net8.0/PalindromoSolution.runtimeconfig.json
+/home/vitor/TesteCsharp/PalindromoSolution/bin/Debug/net8.0/PalindromoSolution.dll
+/home/vitor/TesteCsharp/PalindromoSolution/bin/Debug/net8.0/PalindromoSolution.pdb
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.GeneratedMSBuildEditorConfig.editorconfig
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.AssemblyInfoInputs.cache
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.AssemblyInfo.cs
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.csproj.CoreCompileInputs.cache
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.dll
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/refint/PalindromoSolution.dll
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.pdb
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/PalindromoSolution.genruntimeconfig.cache
+/home/vitor/TesteCsharp/PalindromoSolution/obj/Debug/net8.0/ref/PalindromoSolution.dll
